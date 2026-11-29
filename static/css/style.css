@@ -139,6 +139,11 @@ a:hover {
     height: 22px;
 }
 
+/* The far half of the ring is a solid tone, so it stays visible across the planet. */
+.brand .ring-far {
+    stroke: color-mix(in srgb, currentColor 45%, var(--s9-paper));
+}
+
 .site-header nav,
 .product-nav {
     display: flex;
