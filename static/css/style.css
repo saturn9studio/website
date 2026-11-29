@@ -385,6 +385,20 @@ h1 {
     color: var(--s9-blue);
 }
 
+/* Not out yet: the row without the link */
+.ruled-list .soon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--s9-space-3);
+    min-height: 44px;
+    padding-block: var(--s9-space-2);
+}
+
+.ruled-list .soon span:last-child {
+    color: var(--s9-pencil);
+}
+
 .ruled-list a:hover span:first-child {
     text-decoration: underline 1px;
     text-underline-offset: 4px;
@@ -535,6 +549,29 @@ a.cover-item:hover .cover {
     margin-top: var(--s9-space-5);
     padding: clamp(16px, 4vw, 48px);
     background: var(--s9-desk);
+}
+
+/* Phone screenshots: one to three in a row on the desk sheet, rounded like the phone */
+.phones {
+    display: flex;
+    justify-content: center;
+    gap: clamp(12px, 3vw, 40px);
+    max-width: 880px;
+    margin-top: var(--s9-space-5);
+    padding: clamp(16px, 4vw, 48px);
+    background: var(--s9-desk);
+}
+
+.phones img {
+    flex: 0 1 260px;
+    min-width: 0;
+    height: auto;
+    border-radius: clamp(14px, 2.6vw, 32px);
+}
+
+/* An open iPhone Duo: one wide screen filling the sheet */
+.phones-wide img {
+    flex: 1 1 auto;
 }
 
 /* Docs and plain pages */
